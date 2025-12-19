@@ -1,0 +1,121 @@
+LINUX BASIC COMMANDS (AS EXECUTED)
+
+1. Command: ls -l
+Title: List Files and Directories
+Description: Lists files and directories in long listing format.
+
+2. Command: cd /home
+Title: Change Directory
+Description: Changes the current working directory to /home.
+
+3. Command: pwd
+Title: Print Working Directory
+Description: Displays the current working directory path.
+
+4. Command: mkdir test_folder
+Title: Create Directory
+Description: Creates a new directory named test_folder.
+
+5. Command: rm hello.txt
+Title: Remove File
+Description: Removes the file hello.txt.
+
+6. Command: mv file.txt newfile.txt
+Title: Move or Rename File
+Description: Renames file.txt to newfile.txt.
+
+7. Command: cp file.txt copy.txt
+Title: Copy File
+Description: Copies file.txt to copy.txt.
+
+8. Command: cat /etc/hostname
+Title: View File Content
+Description: Displays the contents of the hostname file.
+
+9. Command: head -n 5 /etc/passwd
+Title: View First Lines of File
+Description: Displays the first 5 lines of /etc/passwd.
+
+10. Command: tail -n 5 /etc/passwd
+Title: View Last Lines of File
+Description: Displays the last 5 lines of /etc/passwd.
+
+11. Command: more /etc/passwd
+Title: Paginated File View
+Description: Displays file content one page at a time.
+
+12. Command: less /etc/passwd
+Title: Interactive File View
+Description: Displays file content with navigation support.
+
+13. Command: nl /etc/passwd
+Title: Number Lines
+Description: Displays file content with line numbers.
+
+14. Command: time ls -l
+Title: Measure Execution Time
+Description: Measures the time taken to execute ls -l.
+
+15. Command: du -sh ~
+Title: Disk Usage
+Description: Shows disk usage of the home directory.
+
+16. Command: df -h
+Title: Disk Free Space
+Description: Shows disk space usage of all file systems.
+
+17. Command: find /etc -name "hosts"
+Title: Search Files
+Description: Searches for files named hosts under /etc.
+
+18. Command: which ls
+Title: Locate Command
+Description: Displays the path of the ls command.
+
+19. Command: whereis bash
+Title: Locate Binary and Manual
+Description: Shows binary and manual page locations of bash.
+
+20. Command: grep root /etc/passwd
+Title: Search Text
+Description: Searches for the word root in /etc/passwd.
+
+21. Command: cut -d: -f1 /etc/passwd
+Title: Extract Columns
+Description: Extracts the first field from /etc/passwd.
+
+22. Command: sort /etc/passwd
+Title: Sort File Content
+Description: Sorts the contents of /etc/passwd.
+
+23. Command: sort file.txt | uniq
+Title: Remove Duplicate Lines
+Description: Removes duplicate lines from file.txt.
+
+24. Command: wc -l /etc/passwd
+Title: Word Count
+Description: Counts number of lines in /etc/passwd.
+
+25. Command: echo "hello" | tr 'a-z' 'A-Z'
+Title: Translate Characters
+Description: Converts lowercase letters to uppercase.
+
+26. Command: diff file1.txt file2.txt
+Title: Compare Files
+Description: Compares two files line by line.
+
+27. Command: awk -F: '{print $1}' /etc/passwd
+Title: Text Processing
+Description: Prints first column of /etc/passwd.
+
+28. Command: xargs
+Title: Build Arguments
+Description: Builds command arguments from input.
+
+29. Command: join file1.txt file2.txt
+Title: Join Files
+Description: Joins lines of two files using a common field.
+
+30. Command: patch < patchfile.diff
+Title: Apply Patch
+Description: Applies changes from a diff file.
